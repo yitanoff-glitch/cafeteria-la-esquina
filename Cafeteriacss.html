@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería La Esquina</title>
+    <meta name="description" content="Cafetería La Esquina - Tu lugar favorito para desayunos, cafés y postres caseros">
+    <meta name="author" content="Tu Nombre">
+    <meta name="keywords" content="cafetería, café, postres, desayunos, bogotá, la esquina">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estiloscss.css">
+</head>
+<body>
+    
+    <header id="header">
+        <h1 id="main-title">Cafetería La Esquina</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#destacados">Destacados</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li>
+                    <a href="#carrito" class="nav-cart-btn" aria-label="Ver carrito de compras">
+                        🛒 <span id="cart-count" class="cart-badge">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        
+        <section id="nosotros">
+            <div class="home__content">
+                <p class="home__eyebrow">Tu lugar favorito</p>
+                <h2 class="home__title">Disfruta el mejor café <span class="home__title-accent">hoy</span></h2>
+                <p class="home__text">
+                    Bienvenido a Cafetería La Esquina, un espacio acogedor donde ofrecemos bebidas calientes, snacks y postres preparados con ingredientes frescos.
+                </p>
+                <div class="home__actions">
+                    <a href="#menu" class="btn btn-primary">Ver menú</a>
+                    <a href="#contacto" class="btn btn-secondary">Contáctanos</a>
+                </div>
+                <dl class="home__stats">
+                    <div>
+                        <dt>100%</dt>
+                        <dd>Grano Arábica</dd>
+                    </div>
+                    <div>
+                        <dt>Casero</dt>
+                        <dd>Postres diarios</dd>
+                    </div>
+                    <div>
+                        <dt>5.0★</dt>
+                        <dd>Calificación</dd>
+                    </div>
+                </dl>
+            </div>
+            <div class="home__visual">
+                <div class="home__shape home__shape--1"></div>
+                <div class="home__shape home__shape--2"></div>
+                <div class="home__shape home__shape--3"></div>
+                
+                <img src="https://cafesbatalla.com/wp-content/uploads/batalla-cafes-que-son-las-cafeterias-de-especialidad.jpg" alt="Interior de una cafetería acogedora con mesas de madera" class="home__image">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2>Menú de Bebidas</h2>
+            <p>Descubre nuestra selección de bebidas frías y calientes.</p>
+            
+            <div class="table-responsive">
+                <table class="menu-table">
+                    <caption>Lista de Precios de Bebidas</caption>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Descripción</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Café Americano</td>
+                            <td>Café filtrado con grano 100% arábica.</td>
+                            <td>$2.500</td>
+                        </tr>
+                        <tr>
+                            <td>Capuccino</td>
+                            <td>Espresso con espuma de leche cremosa.</td>
+                            <td>$3.500</td>
+                        </tr>
+                        <tr>
+                            <td>Latte Frío</td>
+                            <td>Café espresso con leche fría y hielo.</td>
+                            <td>$3.750</td>
+                        </tr>
+                        <tr>
+                            <td>Jugo Natural</td>
+                            <td>Jugo de naranja recién exprimido.</td>
+                            <td>$2.800</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="destacados">
+            <h2 class="highlight">Postres y Snacks</h2>
+            <p>Nuestros productos estrella y delicias del día</p>
+            
+            <div id="productos-container" class="card-container">
+                <p class="loading-text">Cargando delicias de la cocina...</p>
+            </div>
+        </section>
+
+        <section id="carrito" class="cart-section">
+            <h2>Tu Carrito de Compras</h2>
+            <div class="cart-wrapper">
+                <ul id="cart-items" class="cart-items-list">
+                    <li class="empty-cart-message">Tu carrito está vacío. ¡Añade algún antojo!</li>
+                </ul>
+                <div class="cart-summary">
+                    <p class="cart-total-text">Total a Pagar:</p>
+                    <p class="cart-total-price">$<span id="cart-total-value">0</span></p>
+                    <button id="btn-checkout" class="btn btn-primary" disabled>Finalizar Pedido</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <form action="/" method="get" autocomplete="on" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required pattern="[A-Za-z\s]+" placeholder="Tu nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="consulta">Consulta:</label>
+                    <select id="consulta" name="consulta" required>
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="reserva">Reserva</option>
+                        <option value="eventos">Eventos</option>
+                        <option value="general">Consulta general</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit">Enviar Mensaje</button>
+                </div>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer id="main-footer">
+        <p>Copyright &copy; 2026 Cafetería La Esquina | Dirección: Av Jimenez, Bogotá</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
